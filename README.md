@@ -1,16 +1,38 @@
-## Hi there 👋
+# 你好，我是 fcp2004
 
-<!--
-**fcp2004/fcp2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+欢迎来到我的 GitHub 主页。这里是我学习编程、动手做小项目的地方，也会记录一路上的进展和踩过的坑。
 
-Here are some ideas to get you started:
+## 现在在做什么
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 正在打基础：Git、GitHub、Python 和网页开发（HTML / CSS / JavaScript）
+- 用 WorkBuddy 把想法变成能跑起来的东西，从最小的小工具开始
+- 第一个项目就是这份 README——它会自动显示在我的 GitHub 主页上
+
+## 我会的
+
+| 方向 | 状态 | 说明 |
+| --- | --- | --- |
+| Git / GitHub | 练手中 | 建仓库、提交、推送、提 PR |
+| Python | 入门中 | 基础语法、写小脚本 |
+| 网页开发 | 入门中 | HTML、CSS、简单交互 |
+| 数据分析 | 计划中 | 表格处理、图表可视化 |
+
+## 想做的项目
+
+- [x] 注册 GitHub，写好第一份 README
+- [ ] 做一个网页版记账本，能记收支、出图表
+- [ ] 建一个自己的兴趣清单（书影音 / 旅行地点）
+- [ ] 设一个每日简报，自动汇总我关心的信息
+- [ ] 读懂一个开源项目，给它画一张架构图
+
+## 关于这个仓库
+
+这个仓库的名字和我的用户名相同，是 GitHub 的 **Profile README** 特殊仓库。只要文件叫 `README.md`，内容就会自动显示在我的主页 `github.com/fcp2004` 上。
+
+## 怎么联系我
+
+在这个仓库开一个 [Issue](https://github.com/fcp2004/issues) 就可以给我留言——这也是我练习 GitHub 协作的方式。
+
+---
+
+慢慢来，比较快。把每个小项目做完，就是进步。
